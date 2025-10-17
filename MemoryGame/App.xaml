@@ -1,0 +1,14 @@
+﻿<Application x:Class="MemoryGame.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:MemoryGame"
+             xmlns:converters="clr-namespace:MemoryGame.Converters"
+             StartupUri="View/SignInWindow.xaml">
+    <Application.Resources>
+        <converters:NullToBoolConverter x:Key="NullToBoolConverter"/>
+        <converters:BooleanToVisibilityConverter x:Key="BoolToVis"/>
+        <converters:RelativePathToBitmapImageConverter x:Key="RelativePathToBitmapImageConverter"/>
+        <converters:InverseBooleanConverter x:Key="InverseBooleanConverter"/>
+        <converters:SelectedCategoryToBrushConverter x:Key="SelectedCategoryToBrushConverter"/>
+    </Application.Resources>
+</Application>

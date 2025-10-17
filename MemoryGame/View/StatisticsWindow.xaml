@@ -1,0 +1,72 @@
+﻿<Window x:Class="MemoryGame.View.StatisticsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Statistics" Height="400" Width="600" ResizeMode="NoResize" WindowStartupLocation="CenterScreen" WindowStyle="None">
+    
+    <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="/Images/VisualElements/chefsList.png"/>
+        </Grid.Background>
+
+        <Button  
+Margin="517,20,26,333"
+Background="Transparent"
+BorderThickness="0"
+Focusable="False"
+OverridesDefaultStyle="True"
+Click="CloseButton_Click">
+
+            <Button.Template>
+                <ControlTemplate TargetType="Button">
+                    <Grid>
+                        <Image x:Name="NormalImage"
+                   Source="/Images/Buttons/close2.png"
+                   Stretch="Uniform"
+                   RenderOptions.BitmapScalingMode="HighQuality"/>
+
+                        <Image x:Name="HoverImage"
+                   Source="/Images/Buttons/close2.png"
+                   Stretch="Uniform"
+                   RenderOptions.BitmapScalingMode="HighQuality"
+                   Visibility="Collapsed"/>
+                    </Grid>
+
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="NormalImage" Property="Visibility" Value="Collapsed"/>
+                            <Setter TargetName="HoverImage" Property="Visibility" Value="Visible"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Button.Template>
+
+        </Button>
+
+        <ListView x:Name="UsersListView" Background="Transparent" BorderThickness="0" Margin="40,106,40,33">
+            <ListView.Resources>
+                <Style TargetType="ListViewItem">
+                    <Setter Property="Foreground" Value="#513c57"/>
+                    <Setter Property="Background" Value="Transparent"/>
+                    <Setter Property="BorderBrush" Value="Transparent"/>
+                    <Setter Property="Margin" Value="0,3,0,3"/>
+                </Style>
+
+                <Style TargetType="GridViewColumnHeader">
+                    <Setter Property="Foreground" Value="#513c57"/>
+                    <Setter Property="Background" Value="Transparent"/>
+                    <Setter Property="BorderBrush" Value="Transparent"/>
+                    <Setter Property="HorizontalContentAlignment" Value="Center"/>
+                </Style>
+            </ListView.Resources>
+
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Username" DisplayMemberBinding="{Binding username}" Width="150"/>
+                    <GridViewColumn Header="Games Played" DisplayMemberBinding="{Binding GamesPlayed}" Width="120"/>
+                    <GridViewColumn Header="Games Won" DisplayMemberBinding="{Binding GamesWon}" Width="130"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </Grid>
+    
+</Window>

@@ -1,0 +1,327 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Images\Category1\**" />
+    <EmbeddedResource Remove="Images\Category1\**" />
+    <None Remove="Images\Category1\**" />
+    <Page Remove="Images\Category1\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="image22.png" />
+    <None Remove="image3.png" />
+    <None Remove="Images\Avatars\ch1.png" />
+    <None Remove="Images\Avatars\ch2.png" />
+    <None Remove="Images\Avatars\ch3.png" />
+    <None Remove="Images\Breakfast\card1.png" />
+    <None Remove="Images\Breakfast\card2.png" />
+    <None Remove="Images\Breakfast\card3.png" />
+    <None Remove="Images\Breakfast\card4.png" />
+    <None Remove="Images\Breakfast\card5.png" />
+    <None Remove="Images\Breakfast\card6.png" />
+    <None Remove="Images\Breakfast\card7.png" />
+    <None Remove="Images\Breakfast\card8.png" />
+    <None Remove="Images\Buttons\aboutMe.png" />
+    <None Remove="Images\Buttons\aboutMe_hover.png" />
+    <None Remove="Images\Buttons\add.png" />
+    <None Remove="Images\Buttons\addChef.png" />
+    <None Remove="Images\Buttons\add_hover.png" />
+    <None Remove="Images\Buttons\back.png" />
+    <None Remove="Images\Buttons\back_hover.png" />
+    <None Remove="Images\Buttons\button1.png" />
+    <None Remove="Images\Buttons\button2.png" />
+    <None Remove="Images\Buttons\cancel_hover.png" />
+    <None Remove="Images\Buttons\cencel.png" />
+    <None Remove="Images\Buttons\close.png" />
+    <None Remove="Images\Buttons\close2.png" />
+    <None Remove="Images\Buttons\close3.png" />
+    <None Remove="Images\Buttons\closeKitchen-hover.png" />
+    <None Remove="Images\Buttons\closeKitchen.png" />
+    <None Remove="Images\Buttons\close_hover.png" />
+    <None Remove="Images\Buttons\create user.png" />
+    <None Remove="Images\Buttons\decrease.png" />
+    <None Remove="Images\Buttons\delete user.png" />
+    <None Remove="Images\Buttons\delete.png" />
+    <None Remove="Images\Buttons\delete_hover.png" />
+    <None Remove="Images\Buttons\descrease_hover.png" />
+    <None Remove="Images\Buttons\exit.png" />
+    <None Remove="Images\Buttons\fireChef.png" />
+    <None Remove="Images\Buttons\increase.png" />
+    <None Remove="Images\Buttons\increase_hover.png" />
+    <None Remove="Images\Buttons\left-hover.png" />
+    <None Remove="Images\Buttons\left.png" />
+    <None Remove="Images\Buttons\letsCook.png" />
+    <None Remove="Images\Buttons\load.png" />
+    <None Remove="Images\Buttons\load_hover.png" />
+    <None Remove="Images\Buttons\menu.png" />
+    <None Remove="Images\Buttons\menu_hover.png" />
+    <None Remove="Images\Buttons\new user.png" />
+    <None Remove="Images\Buttons\ok.png" />
+    <None Remove="Images\Buttons\ok_hover.png" />
+    <None Remove="Images\Buttons\play.png" />
+    <None Remove="Images\Buttons\play2.png" />
+    <None Remove="Images\Buttons\play2_hover.png" />
+    <None Remove="Images\Buttons\play_hover.png" />
+    <None Remove="Images\Buttons\right-hover.png" />
+    <None Remove="Images\Buttons\right.png" />
+    <None Remove="Images\Buttons\save.png" />
+    <None Remove="Images\Buttons\save_hover.png" />
+    <None Remove="Images\Buttons\statistics.png" />
+    <None Remove="Images\Buttons\statistics_hover.png" />
+    <None Remove="Images\Dessert\card1.png" />
+    <None Remove="Images\Dessert\card2.png" />
+    <None Remove="Images\Dessert\card3.png" />
+    <None Remove="Images\Dessert\card4.png" />
+    <None Remove="Images\Dessert\card5.png" />
+    <None Remove="Images\Dessert\card6.png" />
+    <None Remove="Images\Dessert\card7.png" />
+    <None Remove="Images\Dessert\card8.png" />
+    <None Remove="Images\Lunch\card1.png" />
+    <None Remove="Images\Lunch\card2.png" />
+    <None Remove="Images\Lunch\card3.png" />
+    <None Remove="Images\Lunch\card4.png" />
+    <None Remove="Images\Lunch\card5.png" />
+    <None Remove="Images\Lunch\card6.png" />
+    <None Remove="Images\Lunch\card7.png" />
+    <None Remove="Images\Lunch\card8.png" />
+    <None Remove="Images\VisualElements\backCard.png" />
+    <None Remove="Images\VisualElements\bg.png" />
+    <None Remove="Images\VisualElements\bg_wood.png" />
+    <None Remove="Images\VisualElements\chefsList.png" />
+    <None Remove="Images\VisualElements\model.png" />
+    <None Remove="Images\VisualElements\note.png" />
+    <None Remove="Images\VisualElements\picnicBG.png" />
+    <None Remove="Images\VisualElements\plate.png" />
+    <None Remove="Images\VisualElements\plate2.png" />
+    <None Remove="Images\VisualElements\title.png" />
+    <None Remove="model.png" />
+    <None Remove="note.png" />
+    <None Remove="picnicBG.png" />
+    <None Remove="title.png" />
+    <None Remove="video.gif" />
+    <None Remove="View\image3.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Images\Avatars\ch1.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Avatars\ch2.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Avatars\ch3.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Breakfast\card1.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Breakfast\card2.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Breakfast\card3.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Breakfast\card4.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Breakfast\card5.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Breakfast\card6.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Breakfast\card7.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Breakfast\card8.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\aboutMe.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\aboutMe_hover.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\add.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\add_hover.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\back.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\back_hover.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\cancel_hover.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\cencel.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\close.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\close2.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\close3.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\close_hover.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\decrease.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\delete.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\delete_hover.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\descrease_hover.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\increase.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\increase_hover.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\load.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\load_hover.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\menu.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\menu_hover.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\ok.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\ok_hover.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\play.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\play2.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\play2_hover.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\play_hover.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\save.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\save_hover.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\statistics.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Buttons\statistics_hover.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Dessert\card1.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Dessert\card2.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Dessert\card3.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Dessert\card4.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Dessert\card5.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Dessert\card6.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Dessert\card7.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Dessert\card8.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Lunch\card1.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Lunch\card2.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Lunch\card3.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Lunch\card4.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Lunch\card5.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Lunch\card6.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Lunch\card7.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\Lunch\card8.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\VisualElements\backCard.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\VisualElements\bg.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\VisualElements\bg_wood.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\VisualElements\chefsList.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\VisualElements\model.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\VisualElements\note.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\VisualElements\picnicBG.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\VisualElements\plate.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\VisualElements\plate2.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\VisualElements\title.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="WpfAnimatedGif" Version="2.0.2" />
+  </ItemGroup>
+
+</Project>
